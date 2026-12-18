@@ -1,0 +1,8 @@
+{
+    "dependencies": ["."],
+    "graphs": {
+        "router": "./introduction/router.py:graph",
+        "simple_graph": "./introduction/simple-graph.py:graph"
+    },
+    "env": ".env"
+}

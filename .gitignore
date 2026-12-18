@@ -17,3 +17,6 @@ __pycache__/
 
 # macOS
 .DS_Store
+
+# LangGraph local development
+.langgraph_api/

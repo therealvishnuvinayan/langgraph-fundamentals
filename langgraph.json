@@ -2,7 +2,8 @@
     "dependencies": ["."],
     "graphs": {
         "router": "./introduction/router.py:graph",
-        "simple_graph": "./introduction/simple-graph.py:graph"
+        "simple_graph": "./introduction/simple-graph.py:graph",
+        "react_agent": "./introduction/agent.py:react_graph"
     },
     "env": ".env"
 }

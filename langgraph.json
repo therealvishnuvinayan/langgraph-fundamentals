@@ -3,7 +3,8 @@
     "graphs": {
         "router": "./introduction/router.py:graph",
         "simple_graph": "./introduction/simple-graph.py:graph",
-        "react_agent": "./introduction/agent.py:react_graph"
+        "react_agent": "./introduction/agent.py:react_graph",
+        "react_agent_memory": "./introduction/agent.py:react_graph_memory"
     },
     "env": ".env"
 }
